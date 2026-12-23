@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Sneha 💖</title>
+<meta name="claude:search" content="A cute, emotional mobile birthday website for a best friend. Tap the envelope, blow out candles on a chocolate cake with music, read typed love lines, open reason cards, answer sweet questions, read a letter, redeem coupons, see polaroid photos and watch a final video with fireworks. Pink, soft, hearts and confetti, like a digital birthday card.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#ffe3ec;--bg2:#ffc2d6;--ink:#5b1a3a;--card:rgba(255,255,255,.75);--pink:#e8457c;--pink2:#ff7aa8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#3a1028;--bg2:#5c1a40;--ink:#ffe3ee;--card:rgba(255,255,255,.12)}}
+:root[data-theme="dark"]{--bg1:#3a1028;--bg2:#5c1a40;--ink:#ffe3ee;--card:rgba(255,255,255,.12)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:linear-gradient(160deg,var(--bg1),var(--bg2));color:var(--ink);font-family:'Poppins',system-ui,sans-serif;overflow:hidden;position:relative}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.5),transparent 45%),radial-gradient(circle at 85% 85%,rgba(255,122,168,.35),transparent 50%);pointer-events:none}
+.script{font-family:'Dancing Script',cursive,serif}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:safe center;text-align:center;padding:30px 22px 40px;gap:16px;overflow-y:auto;z-index:1;animation:in .8s ease}
+.screen>*{flex-shrink:0;max-width:100%}
+.screen.on{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1{font-size:46px;margin:0;line-height:1.15;color:var(--pink);text-shadow:0 4px 18px rgba(232,69,124,.25)}
+h2{font-size:32px;margin:0;line-height:1.2;color:var(--pink)}
+p{margin:0;font-size:16px;line-height:1.6}
+.btn{background:linear-gradient(135deg,var(--pink),var(--pink2));color:#fff;border:0;border-radius:999px;padding:14px 30px;font:500 16px 'Poppins',sans-serif;box-shadow:0 8px 20px rgba(232,69,124,.35);cursor:pointer;position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sh 3s infinite}
+@keyframes sh{60%,100%{left:130%}}
+.btn:active{transform:scale(.96)}
+.btn.alt{background:var(--card);color:var(--ink);box-shadow:none;border:1px solid var(--pink2)}
+.btn.alt:after{display:none}
+.card{background:var(--card);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.6);border-radius:24px;padding:28px 22px;width:100%;max-width:340px;min-height:150px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1.6;box-shadow:0 10px 30px rgba(232,69,124,.2)}
+.sign{font-size:28px;color:var(--pink);line-height:1.3}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hearts span{position:absolute;bottom:-40px;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:5}
+#pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;width:0;background:linear-gradient(90deg,var(--pink),var(--pink2));transition:width .6s;z-index:6;border-radius:0 4px 4px 0}
+.env{font-size:100px;animation:bn 1.4s ease-in-out infinite;cursor:pointer}
+@keyframes bn{50%{transform:translateY(-14px) scale(1.06)}}
+.cake{position:relative;width:240px;height:250px;margin-top:26px;cursor:pointer}
+.pl{position:absolute;bottom:-10px;left:-14px;right:-14px;height:14px;background:#fff;border-radius:50%;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px;overflow:hidden}
+.t1{bottom:0;width:240px;height:92px;background:linear-gradient(#6b3526,#4a2218)}
+.t2{bottom:92px;width:170px;height:62px;background:linear-gradient(#7d4130,#5a2c20)}
+.tier:before{content:"";position:absolute;top:0;left:0;right:0;height:28px;background:radial-gradient(circle 9px at 14px 19px,#ffd1e0 98%,transparent) 0 0/28px 28px repeat-x,linear-gradient(#ffd1e0,#ffd1e0) 0 0/100% 14px no-repeat}
+.lbl{position:absolute;bottom:8px;left:0;right:0;height:52px;display:flex;align-items:center;justify-content:center;font-size:28px;line-height:1;color:#ffd1e0;white-space:nowrap;z-index:2;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.b{position:absolute;font-size:22px;line-height:1;z-index:2}
+.candle{position:absolute;bottom:154px;width:10px;height:36px;background:repeating-linear-gradient(45deg,#fff,#fff 6px,var(--pink) 6px,var(--pink) 12px);border-radius:3px}
+.flame{position:absolute;top:-22px;left:-3px;width:16px;height:22px;background:radial-gradient(circle at 50% 70%,#fff3b0,#ffb300 60%,transparent 70%);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:fl .3s infinite alternate;transition:opacity .5s;filter:drop-shadow(0 0 8px #ffb300)}
+.out .flame{opacity:0}
+@keyframes fl{to{transform:scale(1.15) rotate(4deg)}}
+.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--pink2);opacity:.35}.dots i.a{opacity:1}
+.row{display:flex;gap:14px;align-items:center;justify-content:center;min-height:56px;position:relative;width:100%}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:340px}
+.r{background:var(--card);border:1px solid var(--pink2);border-radius:18px;min-height:96px;padding:10px;font:400 13px/1.4 'Poppins',sans-serif;color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.r.f{font-size:30px}.r.o{background:linear-gradient(135deg,var(--pink),var(--pink2));color:#fff}
+.cp{border:2px dashed var(--pink);background:var(--card);border-radius:16px;padding:14px;font:500 15px 'Poppins',sans-serif;color:var(--ink);width:100%;max-width:340px;cursor:pointer}
+.cp.o{opacity:.7;border-style:solid}
+#letter{white-space:pre-line;text-align:left;font-size:15px;min-height:260px;align-items:flex-start}
+.pols{display:flex;flex-wrap:wrap;gap:16px 14px;justify-content:center;max-width:340px}
+.pol{width:150px;background:#fff;color:#5b1a3a;padding:8px 8px 10px;border-radius:6px;box-shadow:0 8px 20px rgba(0,0,0,.2);transform:rotate(-4deg);font-size:12px}
+.pol:nth-child(2){transform:rotate(3deg)}.pol:nth-child(3){transform:rotate(2.5deg)}.pol:nth-child(4){transform:rotate(-3deg)}
+.pb{aspect-ratio:1;background:#ffe3ec;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;font-size:11px;line-height:1.4;padding:6px;margin-bottom:8px;overflow:hidden;position:relative}
+.pb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.vb{width:100%;max-width:340px;aspect-ratio:9/12;border-radius:22px;overflow:hidden;background:var(--card);border:2px dashed var(--pink);position:relative;display:flex;align-items:center;justify-content:center;text-align:center;font-size:15px;line-height:1.5;padding:16px}
+.vb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none;background:#000}
+.has video,.has img{display:block}.has .ph{display:none}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<div class="hearts" id="hearts"></div>
+<canvas id="cv"></canvas>
+
+<section class="screen on" id="s0">
+  <div class="env" onclick="go(1)">💌</div>
+  <h2 class="script">Sneha, I have something for you…</h2>
+  <p>Tap to open 👆</p>
+</section>
+
+<section class="screen" id="s1">
+  <div style="font-size:56px">🎈🎂🎈</div>
+  <p>Today is a very special day…</p>
+  <h1 class="script">Happy Birthday,<br>Sneha 🎀</h1>
+  <p>To my sweetest best friend Sneha: lots of happiness, laughter and a million smiles 🤗</p>
+  <button class="btn" onclick="go(2)">See your surprise ✨</button>
+</section>
+
+<section class="screen" id="s2">
+  <h2 class="script">Make a wish, Sneha 🌸</h2>
+  <p>Close your eyes, make a wish, then blow out the candles</p>
+  <div class="cake" id="cake" onclick="blow()">
+    <div class="pl"></div>
+    <div class="tier t1"></div><div class="tier t2"></div>
+    <div class="lbl script">Sneha 💗</div>
+    <span class="b" style="left:4px;bottom:86px">🍓</span><span class="b" style="left:210px;bottom:86px">🍓</span>
+    <span class="b" style="left:48px;bottom:148px">🍒</span><span class="b" style="left:170px;bottom:148px">🍒</span>
+    <div class="candle" style="left:80px"><div class="flame"></div></div>
+    <div class="candle" style="left:115px"><div class="flame"></div></div>
+    <div class="candle" style="left:150px"><div class="flame"></div></div>
+  </div>
+  <button class="btn" id="bb" onclick="blow()">Blow the candles 🕯️</button>
+  <button class="btn" id="bn" style="display:none" onclick="go(3)">Continue 💌</button>
+</section>
+
+<section class="screen" id="s3">
+  <h2 class="script">Words from my heart 💭</h2>
+  <div class="card" id="line"></div>
+  <div class="dots" id="dots"></div>
+  <button class="btn" id="nx" onclick="next()">Next 💕</button>
+</section>
+
+<section class="screen" id="s4">
+  <h2 class="script">Why are you so special? 💗</h2>
+  <p>Open all the hearts</p>
+  <div class="g" id="grid"></div>
+  <button class="btn" id="rn" style="display:none" onclick="go(5)">Continue 🥺</button>
+</section>
+
+<section class="screen" id="s5">
+  <div style="font-size:52px">🥺</div>
+  <h2 class="script">Sneha, I need to tell you something…</h2>
+  <div class="card" style="font-size:17px">Whatever happened, however it happened, let’s forget it. To me, your friendship is far bigger than all of that. Today is only for happiness, and from tomorrow we go back to our usual masti. 🤗</div>
+  <button class="btn" onclick="go(6)">Okay 💕</button>
+</section>
+
+<section class="screen" id="s6">
+  <h2 class="script">A few questions…</h2>
+  <div class="card" id="q"></div>
+  <div class="row" id="ans">
+    <button class="btn" onclick="yes()">Yes 💖</button>
+    <button class="btn alt" id="no" onmouseover="run()" ontouchstart="run(event)" onclick="run(event)">No 🙈</button>
+  </div>
+</section>
+
+<section class="screen" id="s7">
+  <div style="font-size:48px">💌</div>
+  <h2 class="script">Just for you</h2>
+  <div class="card" id="letter"></div>
+  <p class="script sign" id="sg" style="opacity:0;transition:opacity 1s">— Your best friend, Kanav 🤗</p>
+  <button class="btn" id="ln" style="display:none" onclick="go(8)">One more gift 🎁</button>
+</section>
+
+<section class="screen" id="s8">
+  <h2 class="script">Sneha’s coupons 🎟️</h2>
+  <p>Tap to redeem, all are valid!</p>
+  <button class="cp" onclick="use(this)"></button>
+  <button class="cp" onclick="use(this)"></button>
+  <button class="cp" onclick="use(this)"></button>
+  <button class="cp" onclick="use(this)"></button>
+  <button class="btn" onclick="go(9)">Our memories 📸</button>
+</section>
+
+<section class="screen" id="s9">
+  <h2 class="script">Our memories 📸</h2>
+  <!-- VS CODE: put photos next to this file and set src, e.g. src="photo1.jpg". Empty src shows the placeholder. -->
+  <div class="pols">
+    <div class="pol"><div class="pb"><img src="photo1.jpeg"><div class="ph">📸<br>Photo 1</div></div>My favourite person 💗</div>
+    <div class="pol"><div class="pb"><img src="photo2.jpeg"><div class="ph">📸<br>Photo 2</div></div>Us being weird 😂</div>
+    <div class="pol"><div class="pb"><img src="photo%203.jpeg"><div class="ph">📸<br>Photo 3</div></div>Best day ever ✨</div>
+    <div class="pol"><div class="pb"><img src="photo%204.jpeg"><div class="ph">📸<br>Photo 4</div></div>Forever ♾️</div>
+  </div>
+  <button class="btn" onclick="go(10)">One last surprise 🎥</button>
+</section>
+
+<section class="screen" id="s10">
+  <h2 class="script">One last surprise 🎥</h2>
+  <!-- VS CODE: put video files next to this file and set src, e.g. src="her.mp4" and src="mine.mp4".
+       For ONE video only, delete the second .vb block. Keep videos under 1 min for fast loading. -->
+  
+  <div class="vb">
+    <video controls playsinline preload="auto" src="her-web.mp4"></video>
+    <div class="ph">🎥<br>Loading your video…</div>
+  </div>
+  <button class="btn" id="soundBtn" onclick="playVideo()">Sound on & play 🔊</button>
+  <p class="script sign">Happy Birthday my Sneha 🎂<br>— Your best friend, Kanav 🤗</p>
+  <p style="font-size:13px;opacity:.7">Tap anywhere for fireworks 🎆</p>
+  <button class="btn alt" onclick="go(0)">Watch again 🔁</button>
+</section>
+
+<script>
+var lines=[
+ "Sneha, finding a friend like you is the biggest luck of my life. 🍀",
+ "Your smile can fix even the worst day. 😊",
+ "When everyone else drifts away, you are still the first person I think of. 🥹",
+ "We fight, we sulk, but our friendship never gets smaller. 🤝",
+ "Laughing, fighting, crying with you, I love it all. 🎢",
+ "Today is your day, and I only wish that you stay happy forever. 🎁"
+];
+var why=["Your smile 😊 is my favourite thing","You understand me without me saying a word","Your weird jokes 😂","Your heart, the sweetest I know 💖","You stay by my side even when everything feels bad","You are perfect just the way you are ✨"];
+var qs=["Whatever happened, shall we forget it and start fresh? 🥺","Will we stay best friends forever? 🤗","Today’s treat is on me, deal? 🍕","Promise me you will keep smiling like this forever? 🌸"];
+var cps=["🍕 One free treat, on me","🍫 One chocolate whenever you want","📞 One late-night call, I’ll pick up for sure","🙊 One day of no arguments, I agree to everything"];
+var letter="Sneha,\n\nYou know, I never say it out loud, but you are one of the most important people in my life. You made me laugh, you took care of me, and when I needed you, you stood by me without me saying a word.\n\nForget whatever happened, because your friendship is far bigger than every complaint I could ever have. This birthday I have just one wish: may all your wishes come true and may this lovely smile never fade.\n\nHappy Birthday, my Sneha! 🎂💖";
+var li=0,qi=0,T,FW,opened=0,cur=0;
+function go(n){cur=n;clearInterval(T);clearInterval(FW);document.querySelectorAll('video').forEach(function(v){v.pause()});
+ document.querySelectorAll('.screen').forEach(function(s,i){s.classList.toggle('on',i===n);if(i===n)s.scrollTop=0});
+ document.getElementById('pg').style.width=(n/10*100)+'%';
+ if(n===0){document.getElementById('cake').classList.remove('out');document.getElementById('bb').style.display='';document.getElementById('bn').style.display='none'}
+ if(n===3){li=0;showLine()}if(n===4)cards();if(n===6){qi=0;showQ()}
+ if(n===7){var s=document.getElementById('sg');s.style.opacity=0;document.getElementById('ln').style.display='none';type(document.getElementById('letter'),letter,function(){s.style.opacity=1;document.getElementById('ln').style.display=''})}
+ if(n===8)document.querySelectorAll('.cp').forEach(function(c,i){c.classList.remove('o');c.textContent=cps[i]});
+ if(n===9||n===10)document.querySelectorAll('.vb,.pb').forEach(function(b){var m=b.querySelector('video,img');b.classList.toggle('has',!!(m&&m.getAttribute('src')))});
+ if(n===10)FW=setInterval(function(){burst(45,Math.random()*innerWidth,Math.random()*innerHeight*.6+40)},1100);
+ if(n===1||n===8||n===10)burst(80)}
+function type(el,txt,done){clearInterval(T);el.textContent='';var a=Array.from(txt),i=0;T=setInterval(function(){el.textContent=a.slice(0,++i).join('');if(i>=a.length){clearInterval(T);done&&done()}},a.length>200?32:38)}
+function blow(){var c=document.getElementById('cake');if(c.classList.contains('out'))return;c.classList.add('out');document.getElementById('bb').style.display='none';document.getElementById('bn').style.display='';burst(140);tune()}
+function showLine(){type(document.getElementById('line'),lines[li]);
+ document.getElementById('dots').innerHTML=lines.map(function(_,i){return '<i class="'+(i===li?'a':'')+'"></i>'}).join('');
+ document.getElementById('nx').textContent=li===lines.length-1?'Continue 💗':'Next 💕'}
+function next(){if(li<lines.length-1){li++;showLine()}else go(4)}
+function cards(){opened=0;document.getElementById('rn').style.display='none';var g=document.getElementById('grid');g.innerHTML='';
+ why.forEach(function(w){var b=document.createElement('button');b.className='r f';b.textContent='💗';b.onclick=function(){if(b.classList.contains('o'))return;b.className='r o';b.textContent=w;burst(20);if(++opened===why.length)document.getElementById('rn').style.display=''};g.appendChild(b)})}
+function showQ(){document.getElementById('q').textContent=qs[qi];var n=document.getElementById('no');n.style.position='';n.style.left='';n.style.top=''}
+function yes(){burst(60);if(qi<qs.length-1){qi++;showQ()}else go(7)}
+function run(e){if(e)e.preventDefault();var n=document.getElementById('no'),p=document.getElementById('ans');n.style.position='absolute';
+ n.style.left=Math.random()*(p.clientWidth-110)+'px';n.style.top=(Math.random()*150-50)+'px'}
+function use(c){if(c.classList.contains('o'))return;c.classList.add('o');c.textContent='✅ Redeemed! Tell Kanav 😉';burst(50)}
+function tune(){try{var a=new(window.AudioContext||window.webkitAudioContext)(),t=a.currentTime,m=[[392,.4],[392,.2],[440,.6],[392,.6],[523,.6],[494,1.1],[392,.4],[392,.2],[440,.6],[392,.6],[587,.6],[523,1.1]];
+ m.forEach(function(n){var o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=n[0];o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+n[1]-.05);o.start(t);o.stop(t+n[1]);t+=n[1]})}catch(e){}}
+function playVideo(){var v=document.querySelector('#s10 video');if(!v)return;v.muted=false;v.volume=1;
+ var p=v.play();if(p)p.then(function(){var b=document.getElementById('soundBtn');if(b)b.style.display='none'}).catch(function(){})}
+var H=document.getElementById('hearts');
+setInterval(function(){var s=document.createElement('span');s.textContent=['💖','💕','🌸','💗','✨','🎈'][Math.floor(Math.random()*6)];
+ s.style.left=Math.random()*100+'%';s.style.fontSize=(14+Math.random()*20)+'px';var d=6+Math.random()*6;s.style.animationDuration=d+'s';H.appendChild(s);setTimeout(function(){s.remove()},d*1000)},420);
+var cv=document.getElementById('cv'),x=cv.getContext('2d'),P=[],run_=0;
+function sz(){cv.width=innerWidth;cv.height=innerHeight}sz();addEventListener('resize',sz);
+function burst(k,bx,by){try{navigator.vibrate&&navigator.vibrate(15)}catch(e){}
+ bx=bx==null?innerWidth/2:bx;by=by==null?innerHeight/2:by;
+ for(var i=0;i<k;i++)P.push({x:bx,y:by,vx:(Math.random()-.5)*14,vy:Math.random()*-14-2,c:['#e8457c','#ff9fbd','#ffd166','#fff','#c77dff'][i%5],r:Math.random()*5+3,l:100});if(!run_){run_=1;tick()}}
+function tick(){x.clearRect(0,0,cv.width,cv.height);P=P.filter(function(p){return p.l>0});P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.l--;x.globalAlpha=Math.min(1,p.l/30);x.fillStyle=p.c;x.fillRect(p.x,p.y,p.r,p.r*1.6)});if(P.length)requestAnimationFrame(tick);else{run_=0;x.clearRect(0,0,cv.width,cv.height)}}
+document.addEventListener('pointerdown',function(e){if(cur===10&&!/BUTTON|VIDEO/.test(e.target.tagName))burst(50,e.clientX,e.clientY);
+ ['✨','💖','💕'].forEach(function(t,i){var s=document.createElement('span');s.textContent=t;s.style.cssText='position:fixed;pointer-events:none;z-index:9;transition:all .8s ease-out;left:'+(e.clientX-8)+'px;top:'+(e.clientY-8)+'px';document.body.appendChild(s);
+ requestAnimationFrame(function(){s.style.transform='translate('+((i-1)*34)+'px,-50px) scale(1.4)';s.style.opacity=0});setTimeout(function(){s.remove()},850)})});
+</script>
+</body>
+</html>
